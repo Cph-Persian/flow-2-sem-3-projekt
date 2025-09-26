@@ -1,0 +1,47 @@
+.kurvTitle {
+    margin-top: 100px;
+    text-align: center;
+    font-size: 50px;
+    color: #52889b;
+    font-family: Impact;
+}
+
+.products {
+    width: 100%;
+    margin-top: 100px;
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    place-items: center;
+}
+
+img{
+    width: 200px;
+    height: 200px;
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+}
+
+img:hover{
+    transition: all ease 0.2s;
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.removeKurvBtn{
+    background-color: transparent;
+    border: 2px solid #000;
+    min-width: 100px;
+    padding: 7px;
+    border-radius: 15px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.removeKurvBtn:hover{
+    cursor: pointer;
+    color: #fff;
+    background-color: #EA3323;
+    transition: all ease 0.2s;
+}
