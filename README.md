@@ -1,3 +1,8 @@
+De 3 opgaver i gruppen:
+https://github.com/Cph-Persian/flow-2-sem-3-toejbutik-projekt
+https://github.com/ThomasAnderson19/pipper
+⁦https://github.com/vafacci/flow-2---kontaktbog-pipper-shop⁩
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
